@@ -1,0 +1,252 @@
+:root {
+  --background: #f5f5f4;
+  --foreground: #1c1917;
+  --surface: #ffffff;
+  --surface-alt: #fafaf9;
+  --border: rgba(28, 25, 23, 0.08);
+  --muted: #57534e;
+  --hero-start: #fde68a;
+  --hero-end: #d9f99d;
+  --dark-surface: #1c1917;
+  --dark-border: rgba(255, 255, 255, 0.08);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  margin: 0;
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+button,
+input {
+  font: inherit;
+}
+
+.app-shell {
+  min-height: 100vh;
+  padding: 2.5rem 1.5rem;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin: 0 auto;
+  max-width: 80rem;
+}
+
+.hero-card {
+  background: linear-gradient(135deg, var(--hero-start), #fff, var(--hero-end));
+  border: 1px solid var(--border);
+  border-radius: 1.75rem;
+  box-shadow: 0 20px 45px rgba(28, 25, 23, 0.06);
+  padding: 2rem;
+}
+
+.eyebrow {
+  color: #78716c;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.3em;
+  margin: 0;
+  text-transform: uppercase;
+}
+
+.eyebrow-dark {
+  color: #a8a29e;
+}
+
+.hero-title,
+.panel-title {
+  color: #1c1917;
+  font-size: clamp(2rem, 4vw, 3.5rem);
+  font-weight: 650;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  margin: 1rem 0 0;
+}
+
+.panel-title {
+  font-size: 1.75rem;
+  margin-top: 0.75rem;
+}
+
+.panel-title-dark {
+  color: #fafaf9;
+}
+
+.hero-copy,
+.panel-copy,
+.panel-note,
+.book-author,
+.field-label {
+  color: var(--muted);
+}
+
+.hero-copy,
+.panel-copy {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin: 1rem 0 0;
+  max-width: 42rem;
+}
+
+.panel-copy-dark,
+.field-label-dark {
+  color: #d6d3d1;
+}
+
+.panel-grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.panel {
+  border-radius: 1.75rem;
+  padding: 1.5rem;
+}
+
+.panel-light {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: 0 18px 35px rgba(28, 25, 23, 0.05);
+}
+
+.panel-dark {
+  background: var(--dark-surface);
+  border: 1px solid var(--dark-border);
+  color: #fafaf9;
+  box-shadow: 0 18px 35px rgba(28, 25, 23, 0.14);
+}
+
+.panel-header {
+  align-items: center;
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between;
+}
+
+.pill {
+  background: #f5f5f4;
+  border-radius: 999px;
+  color: #57534e;
+  font-size: 0.875rem;
+  padding: 0.4rem 0.9rem;
+}
+
+.book-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  list-style: none;
+  margin: 1.5rem 0 0;
+  padding: 0;
+}
+
+.book-item {
+  background: var(--surface-alt);
+  border: 1px solid rgba(28, 25, 23, 0.08);
+  border-radius: 1.25rem;
+  padding: 1rem;
+}
+
+.book-title {
+  color: #1c1917;
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin: 0;
+}
+
+.book-author {
+  font-size: 0.95rem;
+  margin: 0.35rem 0 0;
+}
+
+.book-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.field {
+  display: block;
+}
+
+.field-label {
+  display: block;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+}
+
+.field-input {
+  background: #fff;
+  border: 1px solid rgba(28, 25, 23, 0.15);
+  border-radius: 1rem;
+  color: #1c1917;
+  outline: none;
+  padding: 0.9rem 1rem;
+  width: 100%;
+}
+
+.field-input:focus {
+  border-color: #d97706;
+}
+
+.field-input-dark {
+  background: #292524;
+  border-color: rgba(255, 255, 255, 0.1);
+  color: #fafaf9;
+}
+
+.submit-button {
+  background: #fcd34d;
+  border: 0;
+  border-radius: 1rem;
+  color: #1c1917;
+  cursor: pointer;
+  font-weight: 700;
+  padding: 0.95rem 1rem;
+  transition: background 120ms ease;
+}
+
+.submit-button:hover {
+  background: #fde68a;
+}
+
+.submit-button:disabled {
+  background: #78716c;
+  cursor: not-allowed;
+}
+
+.message {
+  border-radius: 1rem;
+  margin-top: 1rem;
+  padding: 0.85rem 1rem;
+}
+
+.message-error {
+  background: #fff1f2;
+  color: #be123c;
+}
+
+.message-error-dark {
+  background: rgba(136, 19, 55, 0.4);
+  color: #fecdd3;
+}
+
+.message-success-dark {
+  background: rgba(6, 95, 70, 0.4);
+  color: #bbf7d0;
+}
+
+@media (min-width: 1024px) {
+  .panel-grid {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  }
+}
