@@ -1,12 +1,11 @@
 import { ApolloServer } from '@apollo/server';
 import { ApolloServerPluginLandingPageDisabled } from '@apollo/server/plugin/disabled';
 import { startStandaloneServer } from '@apollo/server/standalone';
-import { resolvers } from './resolvers/index.js';
-import { typeDefs } from './schema/typeDefs.js';
+import { bookResolvers, bookTypeDefs } from './modules/books/index.js';
 
 const server = new ApolloServer({
-  typeDefs,
-  resolvers,
+  typeDefs: bookTypeDefs,
+  resolvers: bookResolvers,
   plugins: [ApolloServerPluginLandingPageDisabled()]
 });
 

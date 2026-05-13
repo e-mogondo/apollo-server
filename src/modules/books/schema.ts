@@ -1,4 +1,4 @@
-export const typeDefs = `#graphql
+export const bookTypeDefs = `#graphql
   type Book {
     id: ID!
     title: String!
