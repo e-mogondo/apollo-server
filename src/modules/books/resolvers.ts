@@ -1,10 +1,11 @@
-import { books, createBook, type CreateBookInput } from '../data/books.js';
+import { type CreateBookInput } from './data.js';
+import { createBook, getBookById, listBooks } from './service.js';
 
-export const resolvers = {
+export const bookResolvers = {
   Query: {
-    books: () => books,
+    books: () => listBooks(),
     book: (_parent: unknown, args: { id: string }) => {
-      return books.find((book) => book.id === args.id) ?? null;
+      return getBookById(args.id);
     }
   },
   Mutation: {
