@@ -1,16 +1,24 @@
 {
-  "name": "apollo-server-learning",
+  "name": "nest-graphql-learning",
   "version": "1.0.0",
   "private": true,
-  "type": "module",
   "packageManager": "pnpm@10.10.0",
   "scripts": {
-    "dev": "tsx watch src/index.ts",
+    "dev": "tsx watch src/main.ts",
     "build": "tsc --project tsconfig.json",
-    "start": "node dist/index.js"
+    "start": "node dist/main.js"
   },
   "dependencies": {
+    "@as-integrations/express5": "^1.1.2",
     "@apollo/server": "^5.0.0",
+    "@nestjs/apollo": "^13.2.1",
+    "@nestjs/common": "^11.1.8",
+    "@nestjs/core": "^11.1.8",
+    "@nestjs/graphql": "^13.2.1",
+    "@nestjs/platform-express": "^11.1.8",
+    "graphql-tag": "^2.12.6",
+    "reflect-metadata": "^0.2.2",
+    "rxjs": "^7.8.2",
     "graphql": "^16.11.0"
   },
   "devDependencies": {

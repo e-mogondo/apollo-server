@@ -1,6 +1,6 @@
-# Apollo Server Lesson Project
+# NestJS GraphQL Lesson Project
 
-This is a minimal Apollo Server plus TypeScript project for learning GraphQL fundamentals.
+This is a minimal NestJS plus GraphQL project for learning GraphQL fundamentals.
 
 ## Scripts
 
@@ -9,7 +9,7 @@ This is a minimal Apollo Server plus TypeScript project for learning GraphQL fun
 - `pnpm build` compiles TypeScript to `dist`
 - `pnpm start` runs the compiled server
 
-The development server runs at `http://localhost:4000/` and opens Apollo Sandbox in the browser.
+The development server runs at `http://localhost:4000/graphql`.
 
 ## Example query
 
